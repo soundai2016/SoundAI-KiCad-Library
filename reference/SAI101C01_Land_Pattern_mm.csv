@@ -1,0 +1,59 @@
+﻿Feature,Center X mm,Center Y mm (down),Width X mm,Height Y mm,Layers
+Pad 1,-2.95,-2.2,0.7,0.2,Top copper + mask + paste
+Pad 2,-2.95,-1.8,0.7,0.2,Top copper + mask + paste
+Pad 3,-2.95,-1.4,0.7,0.2,Top copper + mask + paste
+Pad 4,-2.95,-1.0,0.7,0.2,Top copper + mask + paste
+Pad 5,-2.95,-0.6,0.7,0.2,Top copper + mask + paste
+Pad 6,-2.95,-0.2,0.7,0.2,Top copper + mask + paste
+Pad 7,-2.95,0.2,0.7,0.2,Top copper + mask + paste
+Pad 8,-2.95,0.6,0.7,0.2,Top copper + mask + paste
+Pad 9,-2.95,1.0,0.7,0.2,Top copper + mask + paste
+Pad 10,-2.95,1.4,0.7,0.2,Top copper + mask + paste
+Pad 11,-2.95,1.8,0.7,0.2,Top copper + mask + paste
+Pad 12,-2.95,2.2,0.7,0.2,Top copper + mask + paste
+Pad 13,-2.2,2.95,0.2,0.7,Top copper + mask + paste
+Pad 14,-1.8,2.95,0.2,0.7,Top copper + mask + paste
+Pad 15,-1.4,2.95,0.2,0.7,Top copper + mask + paste
+Pad 16,-1.0,2.95,0.2,0.7,Top copper + mask + paste
+Pad 17,-0.6,2.95,0.2,0.7,Top copper + mask + paste
+Pad 18,-0.2,2.95,0.2,0.7,Top copper + mask + paste
+Pad 19,0.2,2.95,0.2,0.7,Top copper + mask + paste
+Pad 20,0.6,2.95,0.2,0.7,Top copper + mask + paste
+Pad 21,1.0,2.95,0.2,0.7,Top copper + mask + paste
+Pad 22,1.4,2.95,0.2,0.7,Top copper + mask + paste
+Pad 23,1.8,2.95,0.2,0.7,Top copper + mask + paste
+Pad 24,2.2,2.95,0.2,0.7,Top copper + mask + paste
+Pad 25,2.95,2.2,0.7,0.2,Top copper + mask + paste
+Pad 26,2.95,1.8,0.7,0.2,Top copper + mask + paste
+Pad 27,2.95,1.4,0.7,0.2,Top copper + mask + paste
+Pad 28,2.95,1.0,0.7,0.2,Top copper + mask + paste
+Pad 29,2.95,0.6,0.7,0.2,Top copper + mask + paste
+Pad 30,2.95,0.2,0.7,0.2,Top copper + mask + paste
+Pad 31,2.95,-0.2,0.7,0.2,Top copper + mask + paste
+Pad 32,2.95,-0.6,0.7,0.2,Top copper + mask + paste
+Pad 33,2.95,-1.0,0.7,0.2,Top copper + mask + paste
+Pad 34,2.95,-1.4,0.7,0.2,Top copper + mask + paste
+Pad 35,2.95,-1.8,0.7,0.2,Top copper + mask + paste
+Pad 36,2.95,-2.2,0.7,0.2,Top copper + mask + paste
+Pad 37,2.2,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 38,1.8,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 39,1.4,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 40,1.0,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 41,0.6,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 42,0.2,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 43,-0.2,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 44,-0.6,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 45,-1.0,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 46,-1.4,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 47,-1.8,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 48,-2.2,-2.95,0.2,0.7,Top copper + mask + paste
+Pad 49,0.0,0.0,4.4,4.4,Top copper + mask
+Paste window 1,-1.5,-1.5,1.1,1.1,Top paste
+Paste window 2,-1.5,0.0,1.1,1.1,Top paste
+Paste window 3,-1.5,1.5,1.1,1.1,Top paste
+Paste window 4,0.0,-1.5,1.1,1.1,Top paste
+Paste window 5,0.0,0.0,1.1,1.1,Top paste
+Paste window 6,0.0,1.5,1.1,1.1,Top paste
+Paste window 7,1.5,-1.5,1.1,1.1,Top paste
+Paste window 8,1.5,0.0,1.1,1.1,Top paste
+Paste window 9,1.5,1.5,1.1,1.1,Top paste

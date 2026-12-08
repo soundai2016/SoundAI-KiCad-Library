@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "SoundAI")(type "KiCad")(uri "${SOUNDAI_KICAD_DIR}/symbols/SoundAI.kicad_sym")(options "")(descr "SoundAI acoustic sensing processors"))
+)

@@ -1,0 +1,14 @@
+{
+  "source_archive": "SAI101C01_Datasheet(1).tar",
+  "sha256": "a0a4c994abf3ce2a685dc42c379fc1080a3b38e0b57e247fa087c473e0a29f64",
+  "original_files": {
+    "3D/SAI101C01_QFN-48_6x6mm_P0.4mm_EP4.4x4.4mm.step": "e3f06f24a63d0072629afb13b6afbc0a712ab81bd913ab930b766b2bc818f695",
+    "KiCad/SoundAI.kicad_sym": "4af2d051f9761fa9eb288ed5a1b55e4b0701e92e2a359898bfd3ec8a16e88d74",
+    "KiCad/SoundAI.pretty/SAI101C01_QFN-48_6x6mm_P0.4mm_EP4.4x4.4mm.kicad_mod": "e61c4cdd9587f9756bfe0cbf8080d856fa867dee258f6139c9927eb934f52a1c",
+    "Reference/SAI101C01_Datasheet_V2.2_CN.pdf": "454e81408b4c42eadc6739fb10a4960ca23572ceb9dcc14352480cc6ebc24922",
+    "Reference/SAI101C01_Datasheet_V2.2_EN.pdf": "87840229ef809eea48b3d9dd788e63b3e8a8a6f683ab4d8de65c8fc906d1a03c",
+    "Reference/SAI101C01_Land_Pattern.pdf": "ddf739dbaca0e8a346e9f7b6e06e9a88b635e8e1c2efe2d47e26703e8cba79c4",
+    "Reference/SAI101C01_Land_Pattern_mm.csv": "3c787c98ee22b4606c3c0da1372bfd5d6b9dcbb4f3ad700d862dfdeba28523f7",
+    "Reference/SAI101C01_Pin_Map.csv": "cd41973b4e54f621c06ea6f62d18779e2f6babe2e78d016336b83bc25221a4d5"
+  }
+}
